@@ -1,0 +1,6 @@
+.header {
+    background-image: radial-gradient(gray, #333);
+    color: whitesmoke;
+    padding: 20px;
+    text-shadow: 0 2px 5px #333;
+}

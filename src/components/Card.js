@@ -1,3 +1,4 @@
+import './Card.css';
 export default function Card({ title, content }) {
   return (
     <div className="card">
